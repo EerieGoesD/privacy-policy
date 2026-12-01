@@ -14,7 +14,7 @@
 <a href="/privacy-policy/" class="back">&lt; all policies</a>
 
 <h1>Snuffed Privacy Policy</h1>
-<p><em>Last updated: October 28, 2026</em></p>
+<p><em>Last updated: December 1, 2026</em></p>
 
 <p>Snuffed ("the app") is an app from EERIE that counts the time since your last cigarette and shows the health milestones you reach. The app has no accounts and no sign-in. Everything you enter stays on your own device.</p>
 
@@ -32,18 +32,22 @@
 
 <h2>Purchases</h2>
 <p>On iPhone, iPad and Mac, the free trial and the one-time purchase are handled entirely by Apple through the App Store. We never see your payment details or your Apple ID. The app only asks the App Store whether the trial has started and whether the purchase has been made.</p>
-<p>On Android, the app offers a 15-day free trial and then a one-time purchase through Google Play, which handles the payment. The app asks Google Play whether you have bought Snuffed. We never see your name, your payment details or your Google account.</p>
-<p>So that the Android trial cannot be restarted by reinstalling the app, the date it started is kept on a server we run on Cloudflare. It is stored next to a scrambled identifier for your phone: a one-way hash made on the phone from the identifier Android gives this app on that device (the Android ID). The Android ID itself never leaves your phone, and the hash cannot be turned back into it. The record holds no name, email address, Google account or anything you enter in the app, and it is used for nothing except the trial. Because it holds nothing that identifies you, we have no way to tell which record belongs to whom.</p>
+<p>On Android, the app offers a free trial, 15 days in the Google Play version and 7 days in the AppGallery version, and then a one-time purchase handled by the store the app came from: Google Play, or HUAWEI In-App Purchases (HUAWEI IAP) in the AppGallery version. The app asks that store whether you have bought Snuffed. We never see your name, your payment details, or your Google account or HUAWEI ID.</p>
+<p>In the AppGallery version, HUAWEI IAP hands the app a record of the purchase (an order ID, the product and its price, signed by Huawei). The app checks that record on your phone to confirm the unlock is paid, keeps only whether the app is unlocked, and sends the record nowhere.</p>
+<p>So that the Android trial cannot be restarted by reinstalling the app, the date it started is kept on a server we run on Cloudflare. It is stored next to a scrambled identifier for your phone: a one-way hash made on the phone from the identifier Android gives this app on that device (the Android ID). The Android ID itself never leaves your phone, and the hash cannot be turned back into it. The record holds no name, email address, Google account, HUAWEI ID or anything you enter in the app, and it is used for nothing except the trial. Because it holds nothing that identifies you, we have no way to tell which record belongs to whom.</p>
 <p>On Windows, Snuffed is obtained through the Microsoft Store, which handles any payment. We never see your payment details or your Microsoft account, and the Windows app itself makes no store checks.</p>
 
 <h2>Network use</h2>
-<p>Apart from the store checks above, the app works offline. The Windows version makes no network connections of its own. The Android version connects only to Google Play and to our trial server: when it opens, when you come back to it, and when you start the trial, buy, or restore a purchase. Links inside the app, such as "Made by EERIE", "Report Issue", "Discussions" and "Feature Request", and on Windows and Android "Support This Project", open in your web browser only when you tap or click them, taking you to websites that operate under their own privacy policies.</p>
+<p>Apart from the store checks above, the app works offline. The Windows version makes no network connections of its own. The Android version connects only to the store it came from (Google Play, or HUAWEI IAP in the AppGallery version) and to our trial server: when it opens, when you come back to it, and when you start the trial, buy, or restore a purchase. Links inside the app, such as "Made by EERIE", "Report Issue", "Discussions" and "Feature Request", on Windows and Android "Support This Project", and on Android "Privacy Policy" and "Terms of Use", open in your web browser only when you tap or click them, taking you to websites that operate under their own privacy policies.</p>
 
 <h2>Health information</h2>
 <p>The milestones in the app are general information from public health bodies and published studies, named under each one. They are not medical advice and the app does not collect or share any health data.</p>
 
 <h2>Third parties</h2>
-<p>Snuffed contains no third-party trackers, advertising SDKs, or analytics libraries. In the Android app, Google Play handles the purchase and Cloudflare runs the server that keeps the trial record, each under its own privacy policy.</p>
+<p>Snuffed contains no third-party trackers, advertising SDKs, or analytics libraries. In the Android app, Google Play handles the purchase, or HUAWEI IAP in the AppGallery version, and Cloudflare runs the server that keeps the trial record, each under its own privacy policy. If the app is obtained through the App Store, the Microsoft Store, Google Play or Huawei AppGallery, that store may process data related to download, install, purchase and licensing under its own policies.</p>
+
+<h2>Your rights</h2>
+<p>Everything you enter is on your own device and under your control. The Android trial record is the only thing we keep. To get a copy of it, to have it removed, or for any question or complaint about your data, email the address below; we answer within 30 days. You can also stop the app reaching our trial server by uninstalling it.</p>
 
 <h2>Children's privacy</h2>
 <p>Snuffed does not collect personal information from anyone, including children. The Android trial record holds no name, contact details or account.</p>
