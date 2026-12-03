@@ -14,7 +14,7 @@
 <a href="/privacy-policy/" class="back">&lt; all policies</a>
 
 <h1>Burnrate Privacy Policy</h1>
-<p><em>Last updated: December 2, 2026</em></p>
+<p><em>Last updated: December 3, 2026</em></p>
 
 <p>Burnrate ("the app") is a desktop app from EERIE that shows what your Claude Code and Codex chats cost, worked out from the chat history those two programs save on your computer. The app has no accounts, no sign-in, and no servers of ours. Everything it does happens on your own device.</p>
 
@@ -23,16 +23,23 @@
 
 <h2>What the app reads</h2>
 <p>To add up the costs, the app reads the chat files Claude Code saves in the .claude folder in your user folder, and the chat files Codex saves in the .codex folder (its sessions, archived sessions and the list of chat names). From these it reads each chat's name, the folder it was started in, the text of your prompts, the model used, and the number of tokens each reply used. It only reads these files; it never changes, moves or deletes them.</p>
-<p>To show which commands Claude Code has left running, the app reads the list of programs running on your computer and the command lines of those that Claude Code started. It does not stop or change any of them.</p>
+<p>In the Mac App Store version, macOS only lets the app read these folders after you choose your home folder in the standard macOS folder window. The app then reads only the .claude and .codex folders inside it, and keeps a permission record so you do not have to choose it again.</p>
+<p>To show which commands Claude Code has left running, the app reads the list of programs running on your computer and the command lines of those that Claude Code started. It does not stop or change any of them. The Mac App Store version does not have this feature and does not read the list of running programs.</p>
 
 <h2>Where your data is stored</h2>
-<p>What the app works out from your chat history is kept in memory while it is open and is not saved. The app saves only its own settings and alerts in its storage folder on your computer: the light or dark theme, the time range and project you last picked, your alert limits, whether desktop notifications and the usage readout are on, the window's size and position, and the alerts it has raised (each with the chat's name and the cost it was about). None of this ever leaves your device.</p>
+<p>What the app works out from your chat history is kept in memory while it is open and is not saved. The app saves only its own settings and alerts in its storage folder on your computer: the light or dark theme, the time range and project you last picked, your alert limits, whether desktop notifications and the usage readout are on, the window's size and position, the alerts it has raised (each with the chat's name and the cost it was about), and the AI model prices, if you have downloaded them with Update Prices. In the Mac App Store version it also saves the permission record for your home folder and a copy of your purchase status. None of this ever leaves your device.</p>
 
 <h2>Notifications</h2>
 <p>If desktop notifications are on, alerts are shown through your computer's own notification system. They are created on your device and are not sent anywhere.</p>
 
 <h2>Network use</h2>
-<p>Burnrate works fully offline and does not send your data anywhere. The only time it opens a connection is when you click a link inside the app, such as "Made by EERIE", "Report Issue", "Discussions", "Feature Request" or "Support This Project", which opens that web page in your default browser. Those websites operate under their own privacy policies.</p>
+<p>Burnrate works fully offline and does not send your data anywhere. It goes online only in these cases:</p>
+<ul>
+<li>When you press Update Prices in Settings, it downloads LiteLLM's public list of AI model prices from GitHub (raw.githubusercontent.com). Nothing about you or your chats is sent; like any download, GitHub sees your IP address. It never does this on its own.</li>
+<li>In the Mac App Store version, when you start the free trial, buy the app or restore a purchase, and when it checks your purchase status, it talks to Apple's App Store. Apple handles this under its own privacy policy; we never see your Apple ID or payment details.</li>
+<li>When you click a link inside the app, such as "Made by EERIE", "Report Issue", "Discussions", "Feature Request" or "Support This Project", which opens that web page in your default browser.</li>
+</ul>
+<p>Those services and websites operate under their own privacy policies.</p>
 
 <h2>Your control over your data</h2>
 <p>You can see everything Burnrate stores from inside the app: its settings in Settings, and its alerts in the Alerts tab, where Clear All removes them. Uninstalling the app deletes all of its data. Your Claude Code and Codex chat files belong to those programs and are not touched by Burnrate.</p>
@@ -41,7 +48,7 @@
 <p>Burnrate does not share data with third parties, because it collects none. It contains no third-party trackers, advertising SDKs, or analytics libraries.</p>
 
 <h2>Third-party distribution</h2>
-<p>If the app is obtained through the Microsoft Store or another platform, that platform may process data related to download, purchase, and licensing under its own policy. This policy describes only what the Burnrate app itself does.</p>
+<p>If the app is obtained through the Mac App Store, the Microsoft Store or another platform, that platform may process data related to download, purchase, and licensing under its own policy. This policy describes only what the Burnrate app itself does.</p>
 
 <h2>Children's privacy</h2>
 <p>Burnrate does not collect personal information from anyone, including children.</p>
