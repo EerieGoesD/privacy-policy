@@ -48,13 +48,14 @@
 
 <h2>Free trial and purchase</h2>
 <p>On a computer, the store the app came from handles its free trial and purchase. We never see your payment details or your store account.</p>
-<p>On Android, the app offers a 15-day free trial and then a one-time purchase handled by Google Play. The app asks Google Play whether you have bought it. We do not receive your name, your payment details or your Google account details, and no purchase information is sent to any server of ours.</p>
-<p>So that the Android trial cannot be restarted by reinstalling the app, the date the trial started is kept on a server we run on Cloudflare. It is stored next to a scrambled identifier for your device: a one-way hash made on the device from the identifier Android gives this app on that device (the Android ID). The Android ID itself never leaves your device, and the hash cannot be turned back into it. The record holds no name, email address, Google account or notes of yours, it is not linked to a NoteStash account, and it is used for nothing except the trial. Cloudflare, which runs the server, handles the connection under its own privacy policy.</p>
+<p>On Android, the app offers a free trial and then a one-time purchase handled by the store the app came from: Google Play, or HUAWEI In-App Purchases (HUAWEI IAP) in the AppGallery version. The trial is 15 days in the Google Play version and 7 days in the AppGallery version. The app asks the store whether you have bought it. We do not receive your name, your payment details, your Google account details or your HUAWEI ID, and no purchase information is sent to any server of ours.</p>
+<p>In the AppGallery version, HUAWEI IAP hands the app a record of the purchase (an order ID, the product and its price, signed by Huawei). The app checks that record on your device to confirm the unlock is paid, keeps only whether the app is unlocked, and sends the record nowhere.</p>
+<p>So that the Android trial cannot be restarted by reinstalling the app, the date the trial started is kept on a server we run on Cloudflare. It is stored next to a scrambled identifier for your device: a one-way hash made on the device from the identifier Android gives this app on that device (the Android ID). The Android ID itself never leaves your device, and the hash cannot be turned back into it. The record holds no name, email address, Google account, HUAWEI ID or notes of yours, it is not linked to a NoteStash account, and it is used for nothing except the trial. Cloudflare, which runs the server, handles the connection under its own privacy policy.</p>
 <p>We keep this record so the trial is not given twice on the same device. Because it holds nothing that identifies you, we have no way to tell from a request which record belongs to whom.</p>
 
 <h2>Network use</h2>
 <p>With no account signed in, the app does not send your data anywhere. On a computer it fetches its typefaces from Google Fonts when it starts, which means Google receives the ordinary connection details of that request under its own privacy policy; nothing about you or your notes is included. Other connections are opened only when you sign up or sign in, while you are signed in and your boards are being kept in step, or when you choose to click a link, such as the footer links, which opens that page in your default browser under that site's own privacy policy.</p>
-<p>The Android version does not fetch typefaces. It connects to Google Play and to our server for the trial's start date when it opens, when you come back to it, and when you start the trial, buy, or restore a purchase.</p>
+<p>The Android version does not fetch typefaces. It connects to Google Play (or HUAWEI IAP in the AppGallery version) and to our server for the trial's start date when it opens, when you come back to it, and when you start the trial, buy, or restore a purchase.</p>
 
 <h2>What we don't collect</h2>
 <p>The app does not collect analytics, telemetry, usage data, or device information, apart from the Android trial record described above. The processor and memory figures it can show in its footer are read on your device and never sent anywhere. It does not use advertising SDKs. We do not sell or share your data with anyone, and we do not use it to build a profile of you.</p>
@@ -77,7 +78,7 @@
 <p>NoteStash is not aimed at children and we do not knowingly collect personal information from them.</p>
 
 <h2>Third-party distribution</h2>
-<p>If the app is obtained through the Microsoft Store, Google Play or another platform, the respective platform may process data related to download, purchase, and licensing under their own policies. This policy describes only processing performed by the NoteStash app itself.</p>
+<p>If the app is obtained through the Microsoft Store, Google Play, Huawei AppGallery or another platform, the respective platform may process data related to download, purchase, and licensing under their own policies. This policy describes only processing performed by the NoteStash app itself.</p>
 
 <h2>Changes to this policy</h2>
 <p>If this policy changes, the updated version will be posted at this URL with a new "Last updated" date.</p>
