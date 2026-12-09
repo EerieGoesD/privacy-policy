@@ -14,15 +14,17 @@
 <a href="/privacy-policy/" class="back">&lt; all policies</a>
 
 <h1>Studyist Privacy Policy</h1>
-<p><em>Last updated: November 25, 2026</em></p>
+<p><em>Last updated: December 9, 2026</em></p>
 
-<p>Studyist ("the app") is an app from EERIE for planning what you are studying: cards of topics and tickboxes arranged on a board, with screenshots pinned beside them. Everything you write is kept on your own device. If you choose to create an account, a copy is also kept on a server we run, so your other devices show the same board.</p>
+<p>Studyist ("the app") is an app from EERIE for computers, iPhone, iPad and Android, including Chromebooks, for planning what you are studying: cards of topics and tickboxes arranged on a board, with screenshots pinned beside them. Everything you write is kept on your own device. If you choose to create an account, a copy is also kept on a server we run, so your other devices show the same board.</p>
 
 <h2>What we collect</h2>
 <p>Nothing at all unless you create an account. Without an account the app never contacts us and we hold no data about you. If you do create one, we hold your email address, a scrambled form of your password, and a copy of your own board. There is no analytics, no telemetry and no tracking in either case.</p>
+<p>The Android version adds one small record used only for the free trial: a scrambled identifier for your device and the date and time the trial was started on it (see "Free trial and unlocking the app" below). It holds nothing about you or your board.</p>
 
 <h2>Where your data lives</h2>
 <p>Your cards, the topics and lines on them, your notes, the pictures you paste or add, and your settings are stored on your device, in the app's own storage folder. Settings include the light or dark theme, the lettering and text size, the colours you have used, the board's zoom level and, if you use the optional AI feature, your chosen AI provider, model and API key.</p>
+<p>On Android you add a picture by picking it with your device's own picker. The app receives only the picture you pick, copies it into its own storage folder, and reads nothing else on your device. The app's files are left out of Android's own device backup, so your board is not copied to your Google account by the system.</p>
 
 <h2>Accounts</h2>
 <p>An account is optional and the app works fully without one. It exists so that signing in on another device brings your board with you. To create one you give an email address and pick a password.</p>
@@ -38,6 +40,9 @@
 
 <h2>Free trial and unlocking the app</h2>
 <p>In the Mac App Store and App Store versions, Studyist offers a free trial and then a one-time purchase for permanent access. Both are handled by Apple's App Store, and the app asks the store whether you have started the trial and whether you have bought the unlock. We do not receive your name, your payment details or your Apple Account details, and no purchase information is sent to any server of ours. The Windows version is sold separately through the Microsoft Store, which handles its free trial and purchase; the app itself has no in-app purchase and sends no purchase information anywhere.</p>
+<p>On Android, the app offers a 15-day free trial and then a one-time purchase handled by Google Play. The app asks Google Play whether you have bought it. We do not receive your name, your payment details or your Google account details, and no purchase information is sent to any server of ours.</p>
+<p>So that the Android trial cannot be restarted by reinstalling the app, the date the trial started is kept on a server we run on Cloudflare. It is stored next to a scrambled identifier for your device: a one-way hash made on the device from the identifier Android gives this app on that device (the Android ID). The Android ID itself never leaves your device, and the hash cannot be turned back into it. The record holds no name, email address, Google account or writing of yours, it is not linked to a Studyist account, and it is used for nothing except the trial. Cloudflare, which runs the server, handles the connection under its own privacy policy.</p>
+<p>We keep this record so the trial is not given twice on the same device. Because it holds nothing that identifies you, we have no way to tell from a request which record belongs to whom.</p>
 
 <h2>Optional AI help</h2>
 <p>Studyist includes an optional "Ask AI" feature that is switched off until you set it up yourself. It is a "bring your own key" feature: you choose the AI provider and paste your own API key from that provider. EERIE does not operate an AI service, does not supply a key, and receives nothing from these requests.</p>
@@ -46,16 +51,28 @@
 <p>Your API key is stored locally on your device so you do not have to paste it every time. It is sent only to the provider it belongs to, as part of the request. You can remove it at any time by clearing the field in Settings.</p>
 
 <h2>The usage readout</h2>
-<p>Under the app's name Studyist shows how much processor time and memory the app itself is using, and how much space its own files take up. These figures are measured on your device, shown on screen, and never sent anywhere. They can be switched off in Settings.</p>
+<p>Under the app's name, or in its footer on Android, Studyist shows how much processor time and memory the app itself is using, and how much space its own files take up. These figures are measured on your device, shown on screen, and never sent anywhere. They can be switched off in Settings.</p>
 
 <h2>Network use</h2>
 <p>With no account signed in and no AI key entered, the app works fully offline and does not connect to any server. Connections are opened only when you sign up or sign in, while you are signed in and your board is being kept in step, when you press Ask in the AI panel, when the app checks your trial or purchase with the App Store, or when you choose to click a link such as the footer links, which opens that page in your default browser under that site's own privacy policy.</p>
+<p>The Android version also connects to Google Play and to our server for the trial's start date when it opens, when you come back to it, and when you start the trial, buy, or restore a purchase.</p>
 
 <h2>Exports</h2>
 <p>Exporting writes a Markdown file of your board to a location you choose. That file stays on your device and under your control. The app never uploads it.</p>
 
 <h2>What we don't collect</h2>
-<p>The app does not collect analytics, telemetry, usage data, or device information. It contains no third-party trackers, advertising SDKs, or analytics libraries. We do not sell or share your data with anyone, and we do not use it to build a profile of you.</p>
+<p>The app does not collect analytics, telemetry, usage data, or device information, apart from the Android trial record described above. It contains no third-party trackers, advertising SDKs, or analytics libraries. We do not sell or share your data with anyone, and we do not use it to build a profile of you.</p>
+
+<h2 id="delete-account">Delete your Studyist account</h2>
+<p>To delete your Studyist account and everything stored with it:</p>
+<ol>
+<li>Open Studyist on any device where you are signed in.</li>
+<li>Open Settings.</li>
+<li>Under Your account, choose Delete account.</li>
+<li>Type your password and choose Delete my account.</li>
+</ol>
+<p>If you cannot open the app, email <a href="mailto:eeriegoesd@gmail.com">eeriegoesd@gmail.com</a> from the address the account was made with and ask for the account to be deleted.</p>
+<p>What is deleted: your email address, the scrambled password and the stored copy of your board. What is not affected: the board kept on your own devices, which stays yours, and on Android the free trial record, which is not linked to an account and holds nothing that identifies you.</p>
 
 <h2>Your rights</h2>
 <p>You can ask us for a copy of what we hold about your account, ask us to correct it, or ask us to delete it, by emailing the address below. You can also delete it yourself at any time with Delete account in Settings, which removes the email address, the scrambled password and the stored copy of your board. The copy on your own device is yours and is not affected.</p>
@@ -64,7 +81,7 @@
 <p>Studyist is not aimed at children and we do not knowingly collect personal information from them.</p>
 
 <h2>Third-party distribution</h2>
-<p>If the app is obtained through the Microsoft Store, Apple App Store, or another platform, the respective platform may process data related to download, purchase, and licensing under their own policies. This policy describes only processing performed by the Studyist app itself.</p>
+<p>If the app is obtained through the Microsoft Store, Apple App Store, Google Play or another platform, the respective platform may process data related to download, purchase, and licensing under their own policies. This policy describes only processing performed by the Studyist app itself.</p>
 
 <h2>Changes to this policy</h2>
 <p>If this policy changes, the updated version will be posted at this URL with a new "Last updated" date.</p>
